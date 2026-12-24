@@ -1,5 +1,5 @@
 context:
-  version: "1.0.4"
+  version: "1.1.0"
 
 package:
   name: opfunu
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/o/opfunu/opfunu-${{ version }}.tar.gz
-  sha256: 1ae4e83f435c155d6a6ad28f6118d78df8c73d6827a59323167637d6a1d3bf07
+  sha256: 7f48b661027a1efb22a41d8fb8db11abd0cbf66cb634aa2ece1890d87a3542ea
 
 build:
   noarch: python
